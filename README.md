@@ -1,5 +1,7 @@
 # PBGSBS West Bengal Smallholder Dairy Cattle — Multi-Software Quantitative Evaluation & Biometeorology Pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25631114.svg)](https://doi.org/10.5281/zenodo.25631114)
+
 Reproducible Linux (Ubuntu) pipeline supporting the manuscript:
 > *Multi-software quantitative evaluation, breed-specific heteroscedasticity, spatial structure, and satellite-assisted thermal baseline modelling of smallholder dairy cattle in West Bengal, India* (Genomics and Molecular Biology Laboratory, PBGSBS).
 

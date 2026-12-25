@@ -1,0 +1,18 @@
+# Strictly exclude raw PBGSBS exports, farmer PII, GPS tables, and individual animal lists
+*.zip
+00_nested_zips/
+01_csvs/
+02_clean_inputs/
+03_blupf90/
+09_nasa_power_env/
+*elite_cows*
+*cow_blups*
+*pheno_td*
+*Households*
+*Surveys*
+*Milk Records*
+*Lactation*
+*.docx
+__pycache__/
+.Rhistory
+.RData

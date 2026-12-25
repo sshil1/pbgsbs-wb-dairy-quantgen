@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Multi-software quantitative genetic evaluation, breed heteroscedasticity, spatial structure, and NASA POWER biometeorology pipeline for West Bengal smallholder dairy cattle (PBGSBS)"
+message: "If you use this pipeline or summary tables, please cite this repository and the associated manuscript."
+type: software
+authors:
+  - family-names: Shil
+    given-names: Sharadindu
+    affiliation: "Genomics and Molecular Biology Laboratory (GMBL), Paschim Banga Go-Sampad Bikash Sanstha (PBGSBS), Government of West Bengal, India"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/YOUR_GITHUB_USERNAME/pbgsbs-wb-dairy-quantgen"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-25"
+keywords:
+  - dairy cattle
+  - smallholder genomic selection
+  - BLUPF90+
+  - repeatability
+  - random regression model
+  - breed heteroscedasticity
+  - NASA POWER
+  - West Bengal

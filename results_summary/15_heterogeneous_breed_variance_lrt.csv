@@ -1,0 +1,3 @@
+call,Model,df,AIC,BIC,logLik,Test,L.Ratio,p-value
+"lme.formula(fixed = f_fixed, data = td, random = ~1 | householdid/animalid,     method = ""REML"", control = ctrl)",1,51,13869.3618454514,14180.9783123504,-6883.68092272572,"",,
+"lme.formula(fixed = f_fixed, data = td, random = ~1 | householdid/animalid,     weights = varIdent(form = ~1 | breed_clean), method = ""REML"",     control = ctrl)",2,55,13761.6385358442,14097.695509951,-6825.81926792212,1 vs 2,115.723309607212,4.37355983432311e-24

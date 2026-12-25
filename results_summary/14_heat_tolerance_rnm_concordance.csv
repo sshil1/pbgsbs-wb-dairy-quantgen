@@ -1,0 +1,2 @@
+model,n_cows,intercept_pearson_r,intercept_spearman_rho,slope_pearson_r,slope_spearman_rho,top10_heat_tolerant_overlap_pct
+thi_z,810,0.9999999841700865,0.9999995258168188,0.9999026264884617,0.9998105976892717,98.76543209876543

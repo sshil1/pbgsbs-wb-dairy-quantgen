@@ -9,7 +9,7 @@ authors:
     orcid: "https://orcid.org/0000-0000-0000-0000"
 repository-code: "https://github.com/sshil1/pbgsbs-wb-dairy-quantgen"
 license: MIT
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-25"
 keywords:
   - dairy cattle

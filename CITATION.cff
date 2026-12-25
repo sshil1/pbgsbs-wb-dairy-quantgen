@@ -6,10 +6,9 @@ authors:
   - family-names: Shil
     given-names: Sharadindu
     affiliation: "Genomics and Molecular Biology Laboratory (GMBL), Paschim Banga Go-Sampad Bikash Sanstha (PBGSBS), Government of West Bengal, India"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
 repository-code: "https://github.com/sshil1/pbgsbs-wb-dairy-quantgen"
 license: MIT
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-12-25"
 keywords:
   - dairy cattle
